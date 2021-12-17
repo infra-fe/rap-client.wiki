@@ -7,7 +7,7 @@
 * 点击界面上的场景设置按钮，在弹窗中进行新建或者编辑相应的场景；
 ![Scene Entrance](https://user-images.githubusercontent.com/27669637/146483825-d73b0e16-1144-4e2c-9cd2-cbe6aa10b275.png)
 
-![Scene Config Modal](https://user-images.githubusercontent.com/27669637/146483996-850bece7-5110-4382-b78a-7c809ac2eefd.png)
+![Scene Config Modal](https://user-images.githubusercontent.com/27669637/146484147-f56748b5-f07a-4c86-8a70-0db3a1f1be67.png)
 
 
 * 场景的调用通过显式地传入__scene传参，参数值为场景Key,在创建场景的时候自动生成，也可以编辑更改，同一接口下的场景Key不可重复；
