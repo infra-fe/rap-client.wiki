@@ -6,14 +6,14 @@
 ## 使用说明
 ### 进入【接口校验】
 在接口详情界面，点击【验证】图标，进入接口校验。
-![入口](/resources/rap/interface_validate/cn_enter.png)
+![入口](https://user-images.githubusercontent.com/15014874/148156964-fbef22ac-9687-48e2-bea3-c7d6c8abea96.png)
 ### 编辑【基本设置】
 【基本设置】抽象了目标服务的一些全局配置，如：目标服务地址的基本信息和鉴权用的全局头信息。一般一个接口仓库对应着一个后端服务，此配置是为了提高这些全局配置的可复用性。
 * 编辑【接口服务配置】
     1. 默认设置<br>
     【接口服务配置】为仓库级作用域，会根据上次的配置自动填写，如果本仓库未设置过，则会根据接口文档数据自动填写Mock服务的地址。<br>
     点击【编辑】图标，可进行编辑。<br>
-    ![接口服务配置](/resources/rap/interface_validate/cn_serverSetting.png)
+    ![接口服务配置](https://user-images.githubusercontent.com/15014874/148157069-6cd3cdff-178b-495c-9d25-2df8bc5a36cc.png)
 
     2. 编辑配置<br>
     【域名/IP】目标接口的IP或者域名。<br>
@@ -23,18 +23,18 @@
     【开启SSL】如果目标接口需要使用HTTPS或者WSS，则开启此项。<br>
     【携带Cookie】如果目标接口需要通过cookie携带鉴权信息，则开启此项（<font color="red">* 在非代理模式下，由浏览器访问目标接口，请确保目标接口与rap在同一个主域名下。代理模式尚未实现。</font>）。<br>
     点击【确认】图标，可进行保存。<br>
-    ![编辑接口服务配置](/resources/rap/interface_validate/cn_serverSetting_edit.png)
+    ![编辑接口服务配置](https://user-images.githubusercontent.com/15014874/148157078-73f8b002-0175-4d7d-8df0-0806a7c349f5.png)
 
 * 编辑【全局头信息配置】
     1. 默认设置<br>
     【全局头信息配置】为仓库级作用域，会根据上次的配置自动填写，如果本仓库未设置过，则为空。<br>
     点击【编辑】图标，可进行编辑。<br>
-    ![全局头信息配置](/resources/rap/interface_validate/cn_globalHeaders.png)
+    ![全局头信息配置](https://user-images.githubusercontent.com/15014874/148157138-26ead962-6607-4c84-8e73-14ddb07da8d3.png)
 
     2. 编辑配置<br>
     点击【+】添加一条头信息的配置，请确保【名称】不为空，否则在失去焦点时，会将删除此字段。<br>
     点击【确认】图标，可进行保存。<br>
-    ![编辑全局头信息配置](/resources/rap/interface_validate/cn_globalHeaders_edit.png)
+    ![编辑全局头信息配置](https://user-images.githubusercontent.com/15014874/148157142-43c44764-ebd8-4206-b082-99d6e6d88288.png)
 ### 编辑【目标结果】
 【目标结果】是为了方便与接口响应结果进行对比，比如：是否存在未定义字段、是否确实必填字段、字段类型是否正确、字段值是否为指定的字面值等。当然，系统已根据接口文档的定义自动生成默认值和默认的校验规则。用户可以基于默认值进行编辑和修正。
 
@@ -42,12 +42,12 @@
     1. 默认设置<br>
     【目标结果】为接口级作用域，会根据上次的配置自动填写，如果未设置过，则根据接口文档定义生成默认值并填写。<br>
     点击【编辑】图标，可进行编辑。<br>
-    ![目标结果](/resources/rap/interface_validate/cn_targetResult.png)
+    ![目标结果](https://user-images.githubusercontent.com/15014874/148157244-d71d6c20-7b20-47a0-b1eb-f20d2e5384dc.png)
 
     2. 编辑配置<br>
     在JSON编辑器区域进行修改，如果字段与其定义不相符，则会提示相应的错误。<br>
     如果JSON编辑存在错误提示，则无法进行保存，如果此时切换tab，则会抛弃此次编辑内容。<br>
-    ![编辑目标结果](/resources/rap/interface_validate/cn_targetResult_edit.png)
+    ![编辑目标结果](https://user-images.githubusercontent.com/15014874/148157252-61275f16-31cf-4974-ab78-88cadad0154d.png)
 
 ### 进行【接口请求】
 在【接口请求】，配置需要的业务参数和调用方法（如果必要），点击【调用】按钮，进行目标接口的请求。<br>
@@ -59,27 +59,27 @@
     1. 编辑请求参数<br>
     系统会根据接口定义中的请求参数（Headers参数、Query参数、Body参数）展示对应模块并生成默认值。<br>
     根据需要，修改请求参数内容（增删字段、修改字段类型和值等）。
-    ![query请求参数](/resources/rap/interface_validate/cn_requestParams_query.png)
-    ![body请求参数](/resources/rap/interface_validate/cn_requestParams_body.png)
+    ![query请求参数](https://user-images.githubusercontent.com/15014874/148157503-323e07f1-b08c-45ec-8aa4-cc90cf86613a.png)
+    ![body请求参数](https://user-images.githubusercontent.com/15014874/148157337-2a1b88dd-2b6b-453b-bcac-cb905ac04cd1.png)
 
 * 调用接口
     1. 配置请求方式<br>
     系统会根据接口文档初始化接口地址信息和Body编码方式，一般不建议修改，防止导致与接口文档定义不一致。如果为了试探接口的真实实现方式，可以通过修改进行尝试。<br>
     点击【调用】按钮进行目标接口请求。
-    ![配置post请求](/resources/rap/interface_validate/cn_invoke_post.png)
+    ![配置post请求](https://user-images.githubusercontent.com/15014874/148157354-5cdc3ac3-6fbb-4a1d-8477-7d6721e1decd.png)
 
     2. 调用接口<br>
     如果接口请求失败（服务地址配置错误、服务4xx或者5xx）会提示错误信息。<br>
     提示信息展示6秒后自动关闭，如果鼠标停留在提示信息上，将不自动关闭。
-    ![post请求失败](/resources/rap/interface_validate/cn_invoke_error.png)
+    ![post请求失败](https://user-images.githubusercontent.com/15014874/148157359-6f1d33e7-0b46-4210-bacb-43ac1dc17bce.png)
 
 * 校验接口结果
 如果目标接口请求成功，响应结果将展示在JSON编辑区，并与接口定义的【响应内容】规则进行校验。如果校验失败，进行对应的提示。<br>
 检验结果提示分两个级别，如果存在接口文档未定义的字段（多字段），则是WARNING级别；其他（缺少必填字段、字段类型错误等）则为ERROR级别。
     1. 校验成功
-    ![结果校验成功](/resources/rap/interface_validate/cn_validateSuccess.png)
+    ![结果校验成功](https://user-images.githubusercontent.com/15014874/148157546-c122fea8-9458-416b-851c-76853e6457cf.png)
     2. 校验错误
-    ![结果校验错误](/resources/rap/interface_validate/cn_validateError.png)
+    ![结果校验错误](https://user-images.githubusercontent.com/15014874/148157554-cfaa1b40-d22c-439b-9698-ae164e18b5df.png)
 
 
 # Interface Validate
