@@ -7,7 +7,7 @@ For different data management platforms and different rap version platforms, it 
 
 * 点击仓库中的`导入`按钮，弹出导入操作窗口 Press the `import` button in the repository page, it will pop the import modal；
 ![Import button](https://user-images.githubusercontent.com/13103261/149687983-43efea0b-fba1-4e7c-acf2-8225fc28524e.png)
-
+![Import button English](https://user-images.githubusercontent.com/13103261/149689253-ef47d455-ad53-46b8-abc9-6a93ab903103.png)
 
 * 选择数据来源、合并方式，粘贴导入数据，点击`提交` Select the data resource、merge pattern、past the data, then press the submit button；
 
