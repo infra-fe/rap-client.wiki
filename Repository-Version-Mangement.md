@@ -34,7 +34,7 @@ You also need to select the target version in this case
 
 4. Rapper with version
 Only rapper v3.0.0+ support generate version code
-<img width="989" alt="image" src="https://user-images.githubusercontent.com/13103261/187159186-11132d0a-ba08-469c-9b8f-8fcb83624f97.png">
+<img width="942" alt="image" src="https://user-images.githubusercontent.com/13103261/187159411-c0b01b3f-6e2c-4fdc-b2a1-78637226946e.png">
 
 
 5.import and export with version
