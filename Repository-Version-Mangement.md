@@ -34,7 +34,11 @@ You also need to select the target version in this case
 
 4. Rapper with version
 Only rapper v3.0.0+ support generate version code
+<img width="989" alt="image" src="https://user-images.githubusercontent.com/13103261/187159186-11132d0a-ba08-469c-9b8f-8fcb83624f97.png">
+
+
 5.import and export with version
 import and export a repository in a version, it will notice you to add the versionId params in the link
 <img width="618" alt="image" src="https://user-images.githubusercontent.com/13103261/187115989-e840ff28-f85c-4d80-a9ea-c84c46d7d319.png">
+
 ## Diff Version(coming soon...)
