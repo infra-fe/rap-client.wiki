@@ -2,7 +2,7 @@
 * Repository version management feature is mostly provided for some cases which need to distinguish versions in one project's different life cycles, such as live api, testing api, developing api...
 When you create a new repository it is normally has no versions, if you want to use this feature, you need to do the initialization operation first
 * Press the setting button, select the `version` tab, and then press the `initialize version` button, it will create the first master version, this progress can not be rollback
-<img width="615" alt="image" src="https://user-images.githubusercontent.com/13103261/186888996-91150132-636b-4657-bb6d-9e69665b968c.png">
+<img width="626" alt="image" src="https://user-images.githubusercontent.com/13103261/187334197-f0760eb8-bd5c-43e6-ae3c-825a6d5d1a0a.png">
 
 ## Create Version
 * When you start to use version, you can create a new version from settings page, or you can also create the new version through our openAPI.
